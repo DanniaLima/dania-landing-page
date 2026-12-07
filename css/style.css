@@ -302,3 +302,8 @@ a[role="link"][aria-disabled="true"] {
     transform: rotate(0deg);
   }
 }
+
+/* Espaço entre parágrafos seguidos nos artigos (só onde não há margem definida) */
+.article-copy p + p:not([class*="mt-"]) {
+  margin-top: 1.25rem;
+}
