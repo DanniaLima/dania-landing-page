@@ -88,10 +88,10 @@
     </a>
 
     <!-- Navegação -->
-    <header class="border-b border-forest/10 bg-cream">
+    <header class="border-b border-forest/10 bg-cream px-6 lg:px-8">
       <nav
         aria-label="Navigazione principale"
-        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-6 py-6 lg:px-8"
+        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 py-6"
       >
         <a
           href="#inizio"
@@ -142,16 +142,17 @@
       <section
         id="inizio"
         aria-labelledby="hero-title"
-        class="hero-background relative isolate overflow-hidden px-6 pb-12 pt-12 sm:pb-28 sm:pt-28 lg:px-8"
+        class="hero-background relative isolate overflow-hidden px-6 pb-12 pt-10 sm:pb-20 sm:pt-20 lg:px-8"
       >
         <div
           aria-hidden="true"
           class="dot-pattern pointer-events-none absolute right-6 top-12 -z-10 h-36 w-36 opacity-20 sm:right-20"
         ></div>
 
-        <div class="mx-auto max-w-4xl text-center reveal">
+        <div class="hero-grid mx-auto max-w-6xl reveal">
+          <div class="hero-text">
           <div
-            class="mb-8 inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-forest/10 bg-white/80 px-4 py-2 text-xs font-medium text-leaf sm:text-sm"
+            class="mb-6 inline-flex flex-wrap items-center gap-2 rounded-full border border-forest/10 bg-white/80 px-4 py-2 text-xs font-medium text-leaf sm:text-sm"
           >
             <span aria-hidden="true">🇧🇷</span>
             <span>Brasil</span>
@@ -160,28 +161,25 @@
             <span>Italia</span>
           </div>
 
-          <h1
-            id="hero-title"
-            class="text-4xl font-bold leading-tight tracking-tight text-forest sm:text-6xl lg:text-7xl min-h-[3rem] sm:min-h-[5rem]"
-          >
+          <h1 id="hero-title" class="hero-title font-bold tracking-tight text-forest">
             <span id="tw-part1"></span
-            ><span id="tw-part2" class="text-leaf"></span
-            ><span id="tw-part3" class="wave-emoji"></span>
+            ><span class="hero-name"><span id="tw-part2" class="text-leaf"></span
+            ><span id="tw-part3" class="wave-emoji"></span></span>
           </h1>
 
           <p
             id="typewriter-subtitle"
-            class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-ink/75 sm:text-xl min-h-[3rem]"
+            class="hero-subtitle mt-5 max-w-xl text-lg leading-relaxed text-ink/75 sm:text-xl"
           ></p>
 
           <p
             id="typewriter-code"
-            class="mt-5 font-mono text-xs text-leaf sm:text-sm min-h-[1.5rem]"
+            class="mt-4 min-h-[1.5rem] font-mono text-xs text-leaf sm:text-sm"
           ></p>
 
           <a
             href="#raccomandazioni"
-            class="group mt-10 inline-flex items-center justify-center gap-3 rounded-full bg-forest px-7 py-4 text-sm font-semibold text-white shadow-soft transition-all duration-300 hover:-translate-y-1 hover:bg-leaf hover:shadow-xl motion-reduce:transform-none"
+            class="group mt-8 inline-flex items-center justify-center gap-3 rounded-full bg-forest px-7 py-4 text-sm font-semibold text-white shadow-soft transition-all duration-300 hover:-translate-y-1 hover:bg-leaf hover:shadow-xl motion-reduce:transform-none"
           >
             Scopri i miei preferiti
             <i
@@ -191,7 +189,7 @@
           </a>
 
           <div
-            class="mt-12 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-xs text-ink/65 sm:text-sm"
+            class="hero-tags mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-xs text-ink/65 sm:text-sm"
           >
             <span class="inline-flex items-center gap-2">
               <i class="fa-solid fa-code text-leaf" aria-hidden="true"></i>
@@ -207,6 +205,18 @@
               <i class="fa-solid fa-seedling text-leaf" aria-hidden="true"></i>
               Work in progress
             </span>
+          </div>
+          </div>
+
+          <div class="hero-portrait">
+            <img
+              src="assets/mascote.jpeg"
+              alt="Avatar illustrato di Dannia Lima."
+              width="1024"
+              height="1024"
+              fetchpriority="high"
+              decoding="async"
+            />
           </div>
         </div>
       </section>
@@ -244,34 +254,9 @@
           >
             <!-- História -->
             <div class="min-w-0">
-              <!-- Identidade -->
-              <div
-                class="mb-7 flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left"
-              >
-                <img
-                  src="assets/mascote.jpeg"
-                  alt="Avatar illustrato di Dannia Lima."
-                  width="112"
-                  height="112"
-                  loading="lazy"
-                  decoding="async"
-                  class="h-28 w-28 shrink-0 rounded-full border-4 border-white bg-sage object-cover object-top shadow-soft ring-1 ring-leaf/25 transition-all duration-300 hover:scale-105 motion-reduce:transform-none"
-                />
-
-                <div>
-                  <p class="text-xl font-semibold tracking-tight text-forest">
-                    Dannia Lima
-                  </p>
-
-                  <p class="mt-1 text-sm leading-relaxed text-ink/70">
-                    Brasiliana in Italia. Sviluppatrice in formazione.
-                  </p>
-
-                  <p class="mt-2 font-mono text-xs text-leaf">
-                    Imparo, provo, cresco.
-                  </p>
-                </div>
-              </div>
+              <p class="mb-5 font-mono text-xs text-leaf sm:text-sm">
+                Imparo, provo, cresco.
+              </p>
 
               <!-- Texto pessoal -->
               <div class="space-y-4 text-base leading-7 text-ink/80 sm:text-lg">
@@ -318,24 +303,23 @@
               <div
                 class="overflow-hidden rounded-2xl border border-forest/10 bg-forest p-2 shadow-soft"
               >
-                <img
-                  src="assets/dannia-programando.gif"
-                  alt="Dannia Lima continua a programmare mentre piccole fiamme bruciano sulla scrivania e simboli di codice fluttuano dietro di lei."
-                  width="640"
-                  height="480"
-                  loading="lazy"
-                  decoding="async"
-                  class="block h-auto w-full rounded-xl motion-reduce:hidden"
-                />
-
-                <!-- Alternativa estática para movimento reduzido -->
-                <img
-                  src="assets/mascote.jpeg"
-                  alt="Avatar illustrato di Dannia Lima."
-                  loading="lazy"
-                  decoding="async"
-                  class="hidden aspect-[4/3] w-full rounded-xl object-cover object-top motion-reduce:block"
-                />
+                <picture>
+                  <!-- Alternativa ferma per chi preferisce meno movimento -->
+                  <source
+                    media="(prefers-reduced-motion: reduce)"
+                    srcset="assets/dannia-al-lavoro-fermo.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    src="assets/dannia-al-lavoro.webp"
+                    alt="Dannia Lima, un po’ preoccupata, scrive al portatile mentre dei fogli bruciano sulla scrivania, le esce fumo dalla testa e simboli di codice fluttuano accanto allo schermo."
+                    width="880"
+                    height="657"
+                    loading="lazy"
+                    decoding="async"
+                    class="block h-auto w-full rounded-xl"
+                  />
+                </picture>
               </div>
 
               <figcaption
@@ -355,7 +339,7 @@
         class="scroll-mt-8 border-y border-forest/10 bg-sage/45 px-6 py-12 sm:py-24 lg:px-8"
       >
         <div class="mx-auto max-w-6xl">
-          <div class="mx-auto mb-12 max-w-2xl text-center">
+          <div class="mb-8 max-w-2xl sm:mb-10">
             <span
               class="font-mono text-xs font-medium uppercase tracking-widest text-leaf"
             >
@@ -375,7 +359,7 @@
             </p>
           </div>
 
-          <div class="grid gap-6 md:grid-cols-3">
+          <div class="grid gap-4 md:grid-cols-3 md:gap-6">
             <!-- Produto 1 -->
             <article
               class="recommendation-card group relative flex h-full flex-col overflow-hidden rounded-3xl border border-forest/10 bg-white shadow-soft transition-all duration-300 hover:z-10 hover:scale-105 hover:border-leaf/40 hover:shadow-xl motion-reduce:transform-none reveal"
@@ -388,24 +372,24 @@
                 height="600"
                 loading="lazy"
                 decoding="async"
-                class="block h-48 w-full rounded-t-2xl bg-sage/70 object-cover"
+                class="card-photo block w-full bg-sage/70 object-cover"
               />
 
-              <div class="flex flex-1 flex-col p-6 sm:p-7">
-                <span class="font-mono text-xs text-leaf">
-                  01 / La mia selezione
-                </span>
-
+              <div class="card-body flex flex-1 flex-col">
                 <h3
-                  class="mb-7 mt-3 text-xl font-semibold tracking-tight text-forest"
+                  class="text-xl font-semibold tracking-tight text-forest"
                 >
                   Vitamine e Integratori
                 </h3>
 
+                <p class="card-desc text-ink/75">
+                  La mia esperienza, raccontata senza promesse.
+                </p>
+
                 <a
                   href="integratori.html"
                   aria-label="Scopri di più: Vitamine e Integratori"
-                  class="mt-auto inline-flex items-center justify-between gap-3 rounded-xl bg-forest px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-leaf"
+                  class="card-link mt-auto inline-flex items-center justify-between gap-3 rounded-xl bg-forest px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-leaf"
                 >
                   Scopri di più
                   <i
@@ -428,24 +412,24 @@
                 height="600"
                 loading="lazy"
                 decoding="async"
-                class="block h-48 w-full rounded-t-2xl bg-[#eef0e7] object-cover"
+                class="card-photo block w-full bg-[#eef0e7] object-cover"
               />
 
-              <div class="flex flex-1 flex-col p-6 sm:p-7">
-                <span class="font-mono text-xs text-leaf">
-                  02 / La mia selezione
-                </span>
-
+              <div class="card-body flex flex-1 flex-col">
                 <h3
-                  class="mb-7 mt-3 text-xl font-semibold tracking-tight text-forest"
+                  class="text-xl font-semibold tracking-tight text-forest"
                 >
                   Benessere Quotidiano
                 </h3>
 
+                <p class="card-desc text-ink/75">
+                  Pause, acqua, silenzio e una mela.
+                </p>
+
                 <a
                   href="benessere-quotidiano.html"
                   aria-label="Scopri di più: Benessere Quotidiano"
-                  class="mt-auto inline-flex items-center justify-between gap-3 rounded-xl bg-forest px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-leaf"
+                  class="card-link mt-auto inline-flex items-center justify-between gap-3 rounded-xl bg-forest px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-leaf"
                 >
                   Scopri di più
                   <i
@@ -468,24 +452,24 @@
                 height="600"
                 loading="lazy"
                 decoding="async"
-                class="block h-48 w-full rounded-t-2xl bg-[#e8eeeb] object-cover"
+                class="card-photo block w-full bg-[#e8eeeb] object-cover"
               />
 
-              <div class="flex flex-1 flex-col p-6 sm:p-7">
-                <span class="font-mono text-xs text-leaf">
-                  03 / La mia selezione
-                </span>
-
+              <div class="card-body flex flex-1 flex-col">
                 <h3
-                  class="mb-7 mt-3 text-xl font-semibold tracking-tight text-forest"
+                  class="text-xl font-semibold tracking-tight text-forest"
                 >
                   Cura della Persona
                 </h3>
 
+                <p class="card-desc text-ink/75">
+                  Viso, mani e dieci minuti per me.
+                </p>
+
                 <a
                   href="cura-della-persona.html"
                   aria-label="Scopri di più: Cura della Persona"
-                  class="mt-auto inline-flex items-center justify-between gap-3 rounded-xl bg-forest px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-leaf"
+                  class="card-link mt-auto inline-flex items-center justify-between gap-3 rounded-xl bg-forest px-5 py-3.5 text-sm font-semibold text-white transition-all duration-300 hover:bg-leaf"
                 >
                   Scopri di più
                   <i
@@ -498,7 +482,7 @@
           </div>
 
           <p
-            class="mt-8 flex items-center justify-center gap-2 text-center text-sm text-ink/65"
+            class="mt-8 flex items-center gap-2 text-sm text-ink/65"
           >
             <i class="fa-regular fa-heart text-leaf" aria-hidden="true"></i>
             Scelte personali, condivise con sincerità.
