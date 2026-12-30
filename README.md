@@ -2,7 +2,7 @@
 
 **[Italiano](#italiano)** · **[English](#english)** · **[Português](#português)**
 
-**Online:** https://dania-landing-page.vercel.app/
+**Online:** https://preferiti.dannialima.com/
 
 ---
 
