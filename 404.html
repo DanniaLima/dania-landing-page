@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="it" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Pagina non trovata — Dannia Lima</title>
+    <meta
+      name="description"
+      content="La pagina che cerchi non esiste."
+    />
+    <meta name="author" content="Dannia Lima" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#182d48" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="/js/tailwind-config.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="/css/style.css" />
+
+    <style>
+      /* Página 404: o zero é o mascote, e o código sobe como fumaça */
+      .err-stage {
+        --size: clamp(6.75rem, 34vw, 18rem);
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: clamp(0.15rem, 1.6vw, 1.5rem);
+      }
+
+      .err-digit {
+        font-size: calc(var(--size) * 0.98);
+        font-weight: 700;
+        line-height: 0.8;
+        letter-spacing: -0.04em;
+        color: transparent;
+        background: linear-gradient(160deg, #24588b 15%, #28786b 85%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        filter: drop-shadow(0 18px 18px rgba(36, 88, 139, 0.22));
+        animation: err-float 6s ease-in-out infinite;
+      }
+
+      .err-digit:last-of-type {
+        animation-delay: -3s;
+      }
+
+      .err-zero {
+        position: relative;
+        flex: none;
+        width: var(--size);
+        height: var(--size);
+        margin: clamp(0.6rem, 2vw, 1.25rem);
+        padding: 4px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #24588b, #28786b);
+        box-shadow: 0 34px 60px -28px rgba(24, 45, 72, 0.6);
+      }
+
+      .err-zero img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: 36% 50%;
+      }
+
+      .err-zero::after {
+        content: "";
+        position: absolute;
+        inset: clamp(-0.9rem, -1.6vw, -0.6rem);
+        border: 2px dashed rgba(40, 120, 107, 0.5);
+        border-radius: 50%;
+        animation: err-spin 60s linear infinite;
+      }
+
+      .err-smoke span {
+        position: absolute;
+        bottom: 78%;
+        left: var(--x);
+        font-family: ui-monospace, Consolas, monospace;
+        font-size: clamp(0.95rem, 1.6vw, 1.5rem);
+        font-weight: 600;
+        color: #28786b;
+        opacity: 0;
+        animation: err-rise 7s ease-out infinite;
+        animation-delay: var(--d);
+      }
+
+      .err-smoke span:nth-child(even) {
+        color: #24588b;
+      }
+
+      .err-card {
+        border: 2px solid transparent;
+        background:
+          linear-gradient(#ffffff, #ffffff) padding-box,
+          linear-gradient(
+              135deg,
+              rgba(36, 88, 139, 0.28),
+              rgba(40, 120, 107, 0.28)
+            )
+            border-box;
+        box-shadow: 0 16px 38px -25px rgba(35, 73, 105, 0.3);
+        transition:
+          transform 0.3s,
+          box-shadow 0.3s;
+      }
+
+      @media (hover: hover) {
+        .err-card:hover {
+          transform: translateY(-4px);
+          background:
+            linear-gradient(#ffffff, #ffffff) padding-box,
+            linear-gradient(135deg, #24588b, #28786b) border-box;
+          box-shadow: 0 24px 44px -24px rgba(35, 84, 121, 0.45);
+        }
+
+        .err-card:hover img {
+          transform: scale(1.06);
+        }
+      }
+
+      .err-card img {
+        transition: transform 0.5s;
+      }
+
+      @keyframes err-float {
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+
+      @keyframes err-spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @keyframes err-rise {
+        0% {
+          opacity: 0;
+          transform: translate(0, 30px) scale(0.7);
+        }
+        25% {
+          opacity: 0.75;
+        }
+        100% {
+          opacity: 0;
+          transform: translate(var(--dx), -90px) scale(1.25) rotate(14deg);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .err-card:hover,
+        .err-card:hover img {
+          transform: none;
+        }
+
+        .err-smoke span {
+          opacity: 0.4;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="font-sans text-ink antialiased">
+    <a
+      href="#contenuto"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-xl focus:bg-forest focus:px-5 focus:py-3 focus:text-white"
+    >
+      Vai al contenuto
+    </a>
+
+    <!-- Navigazione coerente con la landing page -->
+    <header class="border-b border-forest/10 bg-cream px-6 lg:px-8">
+      <nav
+        aria-label="Navigazione principale"
+        class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 py-6"
+      >
+        <a
+          href="/#inizio"
+          aria-label="Dannia Lima, torna all'inizio"
+          class="flex items-center gap-2 text-xl font-bold tracking-tight text-forest"
+        >
+          <span
+            aria-hidden="true"
+            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-forest text-sm text-white"
+          >
+            <i class="fa-solid fa-code"></i>
+          </span>
+          <span>Dannia Lima<span class="text-leaf">.</span></span>
+        </a>
+
+        <div
+          class="flex flex-wrap items-center gap-4 text-sm font-medium sm:gap-8"
+        >
+          <a
+            href="/#chi-sono"
+            class="text-ink transition-colors duration-300 hover:text-leaf"
+          >
+            Chi sono
+          </a>
+          <a
+            href="/#raccomandazioni"
+            class="inline-flex items-center gap-2 text-ink transition-colors duration-300 hover:text-leaf"
+          >
+            I miei preferiti
+            <i class="fa-solid fa-arrow-left text-xs" aria-hidden="true"></i>
+          </a>
+          <a
+            href="https://tech.dannialima.com/"
+            class="inline-flex items-center gap-2 text-ink transition-colors duration-300 hover:text-leaf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Tech Corner
+            <i class="fa-solid fa-rocket text-xs" aria-hidden="true"></i>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="contenuto" tabindex="-1">
+      <section
+        class="hero-background relative isolate overflow-hidden px-6 pb-12 pt-14 text-center sm:pb-16 sm:pt-16 lg:px-8"
+      >
+        <div
+          aria-hidden="true"
+          class="dot-pattern pointer-events-none absolute right-6 top-12 -z-10 h-36 w-36 opacity-20 sm:right-20"
+        ></div>
+        <div
+          aria-hidden="true"
+          class="dot-pattern pointer-events-none absolute bottom-8 left-6 -z-10 h-36 w-36 opacity-20 sm:left-20"
+        ></div>
+
+        <div class="mx-auto max-w-4xl">
+          <div class="err-stage">
+            <span class="err-digit" aria-hidden="true">4</span>
+            <div class="err-zero">
+              <picture>
+                <source
+                  media="(prefers-reduced-motion: reduce)"
+                  srcset="/assets/dannia-al-lavoro-fermo.webp"
+                  type="image/webp"
+                />
+                <img
+                  src="/assets/dannia-al-lavoro.webp"
+                  alt="Dannia Lima, un po’ preoccupata, scrive al portatile mentre dei fogli bruciano sulla scrivania."
+                  width="880"
+                  height="657"
+                />
+              </picture>
+            </div>
+            <span class="err-digit" aria-hidden="true">4</span>
+            <div class="err-smoke" aria-hidden="true">
+              <span style="--x: 38%; --d: 0s; --dx: -34px">{ }</span>
+              <span style="--x: 55%; --d: -1.4s; --dx: 26px">&lt;/&gt;</span>
+              <span style="--x: 47%; --d: -2.6s; --dx: -10px">;</span>
+              <span style="--x: 62%; --d: -3.7s; --dx: 40px">( )</span>
+              <span style="--x: 43%; --d: -4.8s; --dx: -22px">404</span>
+              <span style="--x: 52%; --d: -5.9s; --dx: 14px">=&gt;</span>
+            </div>
+          </div>
+
+          <h1
+            class="mt-10 text-3xl font-bold leading-tight tracking-tight text-forest sm:text-5xl"
+          >
+            <span class="sr-only">Errore 404.</span>
+            Questa pagina è andata in fumo
+          </h1>
+          <p
+            class="mx-auto mt-4 max-w-xl text-base leading-relaxed text-ink/75 sm:text-xl"
+          >
+            Forse l’indirizzo contiene un errore, oppure la pagina è stata
+            spostata. Il resto del sito è al suo posto.
+          </p>
+          <div class="mt-8 flex flex-wrap justify-center gap-4">
+            <a
+              href="/"
+              class="group inline-flex items-center gap-3 rounded-full bg-forest px-7 py-4 text-sm font-semibold text-white shadow-soft transition-all duration-300 hover:-translate-y-1 hover:shadow-xl motion-reduce:transform-none"
+            >
+              <i
+                class="fa-solid fa-arrow-left transition-transform duration-300 group-hover:-translate-x-1 motion-reduce:transform-none"
+                aria-hidden="true"
+              ></i>
+              Torna alla home
+            </a>
+            <a
+              href="/#raccomandazioni"
+              class="inline-flex items-center rounded-full border border-forest/20 bg-white px-7 py-4 text-sm font-semibold text-forest transition-all duration-300 hover:-translate-y-1 hover:border-leaf hover:text-leaf motion-reduce:transform-none"
+            >
+              I miei preferiti
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        aria-labelledby="forse-title"
+        class="border-t border-forest/10 bg-white px-6 py-12 sm:py-16 lg:px-8"
+      >
+        <div class="mx-auto max-w-6xl">
+          <h2
+            id="forse-title"
+            class="text-2xl font-bold tracking-tight text-forest sm:text-3xl"
+          >
+            Forse cercavi una di queste
+          </h2>
+          <ul class="mt-8 grid gap-4 lg:grid-cols-3 lg:gap-6">
+            <li>
+              <a
+                href="/integratori.html"
+                class="err-card flex h-full items-center gap-4 rounded-2xl p-3"
+              >
+                <span class="block h-20 w-20 shrink-0 overflow-hidden rounded-xl">
+                  <img
+                    src="/assets/suplementos.jpg"
+                    alt=""
+                    width="160"
+                    height="160"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                  />
+                </span>
+                <span class="min-w-0">
+                  <span class="block font-semibold text-forest">Vitamine e Integratori</span>
+                  <span class="mt-1 block text-sm text-ink/75">La mia esperienza con gli integratori</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="/benessere-quotidiano.html"
+                class="err-card flex h-full items-center gap-4 rounded-2xl p-3"
+              >
+                <span class="block h-20 w-20 shrink-0 overflow-hidden rounded-xl">
+                  <img
+                    src="/assets/benessere-quotidiano.jpg"
+                    alt=""
+                    width="160"
+                    height="160"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                  />
+                </span>
+                <span class="min-w-0">
+                  <span class="block font-semibold text-forest">Benessere Quotidiano</span>
+                  <span class="mt-1 block text-sm text-ink/75">Pause, acqua e piccole abitudini</span>
+                </span>
+              </a>
+            </li>
+            <li>
+              <a
+                href="/cura-della-persona.html"
+                class="err-card flex h-full items-center gap-4 rounded-2xl p-3"
+              >
+                <span class="block h-20 w-20 shrink-0 overflow-hidden rounded-xl">
+                  <img
+                    src="/assets/cura-della-persona.jpg"
+                    alt=""
+                    width="160"
+                    height="160"
+                    loading="lazy"
+                    decoding="async"
+                    class="h-full w-full object-cover"
+                  />
+                </span>
+                <span class="min-w-0">
+                  <span class="block font-semibold text-forest">Cura della Persona</span>
+                  <span class="mt-1 block text-sm text-ink/75">Il mio rituale di cura quotidiano</span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer coerente con la landing page -->
+    <footer class="bg-forest px-6 py-12 text-white lg:px-8">
+      <div class="mx-auto max-w-6xl">
+        <div
+          class="flex flex-col justify-between gap-6 sm:flex-row sm:items-center"
+        >
+          <div>
+            <a
+              href="/#inizio"
+              aria-label="Dannia Lima, torna all'inizio"
+              class="text-2xl font-bold tracking-tight"
+            >
+              Dannia Lima<span class="text-[#b8d0ab]">.</span>
+            </a>
+            <p class="mt-2 text-sm text-white/70">
+              Fatto con cura, caffè e qualche riga di codice.
+            </p>
+          </div>
+          <a
+            href="#contenuto"
+            class="group inline-flex w-fit items-center gap-2 text-sm text-white/80 transition-all duration-300 hover:text-white"
+          >
+            Torna su
+            <i
+              class="fa-solid fa-arrow-up transition-transform duration-300 group-hover:-translate-y-1"
+              aria-hidden="true"
+            ></i>
+          </a>
+        </div>
+        <nav aria-label="Gli altri siti di Dannia" class="mt-6">
+          <ul
+            class="flex flex-wrap items-center gap-x-2 text-sm text-white/80 sm:gap-x-3"
+          >
+            <li>
+              <a
+                href="https://dannialima.com/"
+                class="inline-flex min-h-11 items-center underline-offset-4 transition-colors hover:text-white hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Portfolio</a
+              >
+            </li>
+            <li aria-hidden="true" class="text-white/40">·</li>
+            <li>
+              <a
+                href="https://bio.dannialima.com/"
+                class="inline-flex min-h-11 items-center underline-offset-4 transition-colors hover:text-white hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Bio</a
+              >
+            </li>
+            <li aria-hidden="true" class="text-white/40">·</li>
+            <li>
+              <a
+                href="https://tech.dannialima.com/"
+                class="inline-flex min-h-11 items-center underline-offset-4 transition-colors hover:text-white hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Tech Corner</a
+              >
+            </li>
+            <li aria-hidden="true" class="text-white/40">·</li>
+            <li>
+              <a
+                href="https://games.dannialima.com/"
+                class="inline-flex min-h-11 items-center underline-offset-4 transition-colors hover:text-white hover:underline"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Game Corner</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <div class="mt-8 border-t border-white/15 pt-7">
+          <p class="mt-5 font-mono text-xs text-white/55">
+            © 2026 Sviluppato da
+            <strong class="font-bold text-white">Dannia Lima</strong> — con
+            caffè, cura e curiosità. Tutti i diritti riservati.
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
