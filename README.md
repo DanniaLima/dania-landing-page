@@ -19,6 +19,7 @@ Sito personale in italiano con un po' di codice, un po' di caffè e tanto beness
 | `benessere-quotidiano.html` | Pause, acqua, silenzio e altre piccole abitudini                             |
 | `cura-della-persona.html`   | Il mio rituale di cura quotidiano                                            |
 | `privacy.html`              | Privacy e contatti                                                           |
+| `404.html`                  | Pagina per gli indirizzi che non esistono                                    |
 
 ### Tecnologie
 
@@ -26,7 +27,8 @@ Sito personale in italiano con un po' di codice, un po' di caffè e tanto beness
 - [Tailwind CSS](https://tailwindcss.com/) via CDN, con i colori del sito in `js/tailwind-config.js`
 - [Font Awesome](https://fontawesome.com/) via CDN (icone)
 - JavaScript semplice: `js/animations.js` (animazioni d'ingresso) e `js/typewriter.js` (effetto macchina da scrivere nel titolo)
-- Hosting su [Vercel](https://vercel.com/), pubblicato dal ramo `main`
+- Font [Outfit](https://fonts.google.com/specimen/Outfit), servito dal sito stesso da `assets/fonts/` (licenza OFL inclusa)
+- Hosting su [Cloudflare Pages](https://pages.cloudflare.com/), pubblicato dal ramo `main`
 
 ### Struttura
 
@@ -37,9 +39,10 @@ Sito personale in italiano con un po' di codice, un po' di caffè e tanto beness
 ├── benessere-quotidiano.html
 ├── cura-della-persona.html
 ├── privacy.html
+├── 404.html
 ├── sitemap.xml
 ├── robots.txt
-├── assets/        immagini, GIF e favicon
+├── assets/        immagini, scena animata (WebP), font e favicon
 ├── css/style.css  stili propri
 └── js/            configurazione di Tailwind e script
 ```
@@ -56,7 +59,7 @@ npx serve .
 
 ### Pubblicazione
 
-A ogni `git push` sul ramo `main`, Vercel pubblica automaticamente la nuova versione.
+A ogni `git push` sul ramo `main`, Cloudflare Pages pubblica automaticamente la nuova versione.
 
 ### Note
 
@@ -85,6 +88,7 @@ A personal website in Italian with a bit of code, a bit of coffee and a lot of w
 | `benessere-quotidiano.html` | Breaks, water, silence and other small habits                               |
 | `cura-della-persona.html`   | My daily self-care ritual                                                   |
 | `privacy.html`              | Privacy and contact                                                         |
+| `404.html`                  | Page shown for addresses that do not exist                                  |
 
 ### Tech stack
 
@@ -92,7 +96,8 @@ A personal website in Italian with a bit of code, a bit of coffee and a lot of w
 - [Tailwind CSS](https://tailwindcss.com/) via CDN, with the site colours in `js/tailwind-config.js`
 - [Font Awesome](https://fontawesome.com/) via CDN (icons)
 - Simple JavaScript: `js/animations.js` (entrance animations) and `js/typewriter.js` (typewriter effect on the headline)
-- Hosted on [Vercel](https://vercel.com/), deployed from the `main` branch
+- [Outfit](https://fonts.google.com/specimen/Outfit) font, served by the site itself from `assets/fonts/` (OFL licence included)
+- Hosted on [Cloudflare Pages](https://pages.cloudflare.com/), deployed from the `main` branch
 
 ### Structure
 
@@ -103,9 +108,10 @@ A personal website in Italian with a bit of code, a bit of coffee and a lot of w
 ├── benessere-quotidiano.html
 ├── cura-della-persona.html
 ├── privacy.html
+├── 404.html
 ├── sitemap.xml
 ├── robots.txt
-├── assets/        images, GIF and favicon
+├── assets/        images, animated scene (WebP), fonts and favicon
 ├── css/style.css  custom styles
 └── js/            Tailwind config and scripts
 ```
@@ -122,7 +128,7 @@ npx serve .
 
 ### Deployment
 
-Every `git push` to the `main` branch is published automatically by Vercel.
+Every `git push` to the `main` branch is published automatically by Cloudflare Pages.
 
 ### Notes
 
@@ -148,9 +154,10 @@ Site pessoal em italiano, com um pouco de código, um pouco de café e muito bem
 | --------------------------- | ------------------------------------------------------------------------- |
 | `index.html`                | Página principal: apresentação, "Chi sono" e os cartões das recomendações |
 | `integratori.html`          | Minha experiência com vitaminas e integratori                             |
-| `benessere-quotidiano.html` | Pausas, água, silêncio e outras pequenas abitudini                        |
+| `benessere-quotidiano.html` | Pausas, água, silêncio e outros pequenos hábitos                          |
 | `cura-della-persona.html`   | Meu ritual de cuidado diário                                              |
 | `privacy.html`              | Privacidade e contatos                                                    |
+| `404.html`                  | Página para endereços que não existem                                     |
 
 ### Tecnologias
 
@@ -158,7 +165,8 @@ Site pessoal em italiano, com um pouco de código, um pouco de café e muito bem
 - [Tailwind CSS](https://tailwindcss.com/) via CDN, com as cores do site em `js/tailwind-config.js`
 - [Font Awesome](https://fontawesome.com/) via CDN (ícones)
 - JavaScript simples: `js/animations.js` (animações de entrada) e `js/typewriter.js` (efeito de máquina de escrever no título)
-- Hospedagem na [Vercel](https://vercel.com/), publicada a partir da branch `main`
+- Fonte [Outfit](https://fonts.google.com/specimen/Outfit), servida pelo próprio site a partir de `assets/fonts/` (licença OFL incluída)
+- Hospedagem no [Cloudflare Pages](https://pages.cloudflare.com/), publicada a partir da branch `main`
 
 ### Estrutura
 
@@ -169,9 +177,10 @@ Site pessoal em italiano, com um pouco de código, um pouco de café e muito bem
 ├── benessere-quotidiano.html
 ├── cura-della-persona.html
 ├── privacy.html
+├── 404.html
 ├── sitemap.xml
 ├── robots.txt
-├── assets/        imagens, GIF e favicon
+├── assets/        imagens, cena animada (WebP), fontes e favicon
 ├── css/style.css  estilos próprios
 └── js/            configuração do Tailwind e scripts
 ```
@@ -188,7 +197,7 @@ npx serve .
 
 ### Publicação
 
-A cada `git push` na branch `main`, a Vercel publica a nova versão automaticamente.
+A cada `git push` na branch `main`, o Cloudflare Pages publica a nova versão automaticamente.
 
 ### Notas
 
