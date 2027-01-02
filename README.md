@@ -26,7 +26,7 @@ Sito personale in italiano con un po' di codice, un po' di caffè e tanto beness
 - HTML e CSS puri, nessuna fase di build
 - [Tailwind CSS](https://tailwindcss.com/) via CDN, con i colori del sito in `js/tailwind-config.js`
 - [Font Awesome](https://fontawesome.com/) via CDN (icone)
-- JavaScript semplice: `js/animations.js` (animazioni d'ingresso) e `js/typewriter.js` (effetto macchina da scrivere nel titolo)
+- JavaScript semplice: `js/animations.js` (animazioni d'ingresso), `js/typewriter.js` (effetto macchina da scrivere nel titolo) e `js/current-year.js` (anno aggiornato nel piè di pagina)
 - Font [Outfit](https://fonts.google.com/specimen/Outfit), servito dal sito stesso da `assets/fonts/` (licenza OFL inclusa)
 - Hosting su [Cloudflare Pages](https://pages.cloudflare.com/), pubblicato dal ramo `main`
 
@@ -95,7 +95,7 @@ A personal website in Italian with a bit of code, a bit of coffee and a lot of w
 - Plain HTML and CSS, no build step
 - [Tailwind CSS](https://tailwindcss.com/) via CDN, with the site colours in `js/tailwind-config.js`
 - [Font Awesome](https://fontawesome.com/) via CDN (icons)
-- Simple JavaScript: `js/animations.js` (entrance animations) and `js/typewriter.js` (typewriter effect on the headline)
+- Simple JavaScript: `js/animations.js` (entrance animations), `js/typewriter.js` (typewriter effect on the headline) and `js/current-year.js` (keeps the footer year up to date)
 - [Outfit](https://fonts.google.com/specimen/Outfit) font, served by the site itself from `assets/fonts/` (OFL licence included)
 - Hosted on [Cloudflare Pages](https://pages.cloudflare.com/), deployed from the `main` branch
 
@@ -164,7 +164,7 @@ Site pessoal em italiano, com um pouco de código, um pouco de café e muito bem
 - HTML e CSS puros, sem etapa de build
 - [Tailwind CSS](https://tailwindcss.com/) via CDN, com as cores do site em `js/tailwind-config.js`
 - [Font Awesome](https://fontawesome.com/) via CDN (ícones)
-- JavaScript simples: `js/animations.js` (animações de entrada) e `js/typewriter.js` (efeito de máquina de escrever no título)
+- JavaScript simples: `js/animations.js` (animações de entrada), `js/typewriter.js` (efeito de máquina de escrever no título) e `js/current-year.js` (ano atualizado no rodapé)
 - Fonte [Outfit](https://fonts.google.com/specimen/Outfit), servida pelo próprio site a partir de `assets/fonts/` (licença OFL incluída)
 - Hospedagem no [Cloudflare Pages](https://pages.cloudflare.com/), publicada a partir da branch `main`
 
